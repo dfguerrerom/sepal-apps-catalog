@@ -554,22 +554,6 @@
       "branch": "release"
     },
     {
-      "hidden": true,
-      "id": "pyeo",
-      "label": "Python for Earth Observation (PyEO)",
-      "path": "/sandbox/jupyter/voila/render/shared/apps/pyeo",
-      "endpoint": "jupyter",
-      "tags": [],
-      "pinned": false,
-      "googleAccountRequired": false,
-      "logoRef": "sepal.png",
-      "author": "Matthew-J-Payne",
-      "description": "Python for Earth Observation (PyEO) provides a modular set of Python scripts for machine learning applied to Earth observation and GIS data. It covers downloading, preprocessing, baseline composite creation, classification and validation.",
-      "tagline": "Python scripts for machine learning on Earth observation data, from download and preprocessing to classification and validation",
-      "projectLink": "https://github.com/clcr/pyeo",
-      "repository": "https://github.com/clcr/pyeo"
-    },
-    {
       "id": "se.plan",
       "label": "se.plan",
       "path": "/api/app-launcher/se.plan",
