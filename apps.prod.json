@@ -493,7 +493,7 @@
       "repository": "https://github.com/sepal-contrib/sepal_mgci",
       "port": 8766,
       "branch": "main",
-      "commit": "fe65ebf6732ea5b62e92cbcd79ec21abec372859",
+      "commit": "8b59d89dfefa1f65f5a8e53e318fa6b89ab96e65",
       "translations": {
         "es": {
           "tagline": "Subindicadores A y B del ODS 15.4.2 para las unidades de reporte de un país o una región",
@@ -661,7 +661,7 @@
       "endpoint": "docker",
       "repository": "https://github.com/sepal-contrib/sepal-gee-bundle",
       "branch": "main",
-      "commit": "beb863d0b67e3c2427586efeea36a330c47a4895",
+      "commit": "fc9f08aeadbb05d4d1d5b52fc692b98ce3f57e3d",
       "port": 8768,
       "googleAccountRequired": true,
       "logoRef": "sepal.png",
