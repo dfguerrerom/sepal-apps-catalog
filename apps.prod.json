@@ -573,7 +573,7 @@
       "repository": "https://github.com/sepal-contrib/se.plan",
       "port": 8765,
       "branch": "main",
-      "commit": "88c258128f5d5a3ee69529477f41e27a64768940",
+      "commit": "9911df517de2767e199b6064e64376c982fce5cf",
       "translations": {
         "es": {
           "tagline": "Índice de aptitud para la restauración forestal de 1 a 5, ponderando datos ecológicos con beneficios, costes y riesgos",
