@@ -834,6 +834,37 @@
           "description": "Spatial Risk Modelling rassemble des variables prédictives issues de rasters locaux et/ou d'Earth Engine, puis entraîne et compare des modèles à fenêtre mobile, JNR, iCAR, GLM et random forest. Il évalue les cartes de risque de déforestation et de dégradation forestière obtenues et exporte les couches validées."
         }
       }
+    },
+    {
+      "id": "gedi-calibration",
+      "label": "GEDI Calibration",
+      "path": "/sandbox/jupyter/voila/render/shared/apps/gedi-calibration/ui.ipynb?voila-theme=dark",
+      "endpoint": "jupyter",
+      "tags": [],
+      "pinned": false,
+      "googleAccountRequired": false,
+      "logoRef": "sepal.png",
+      "author": "The SEPAL team",
+      "description": "GEDI Calibration pairs national forest inventory plots with GEDI Version 3 lidar shots and fits a biomass model to them, following Bullock et al. (2023). The calibrated model values a sample of GEDI footprints, which train a biomass map from OlmoEarth embeddings and export as training points for a Regression recipe. Reading GEDI requires a NASA Earthdata login.",
+      "tagline": "Aboveground biomass from GEDI lidar calibrated with forest inventory plots, mapped from OlmoEarth embeddings",
+      "projectLink": "https://github.com/sepal-contrib/gedi-calibration",
+      "repository": "https://github.com/sepal-contrib/gedi-calibration",
+      "branch": "release",
+      "cacheVenv": true,
+      "releasedOn": "2026-12-10",
+      "requirements": {
+        "minRamGiB": 8
+      },
+      "translations": {
+        "es": {
+          "tagline": "Biomasa aérea a partir de lidar GEDI calibrado con parcelas de inventario forestal, cartografiada con embeddings de OlmoEarth",
+          "description": "GEDI Calibration empareja parcelas de inventario forestal con disparos lidar de GEDI Versión 3 y ajusta un modelo de biomasa, según Bullock et al. (2023). El modelo valora una muestra de huellas GEDI, que entrenan un mapa de biomasa con embeddings de OlmoEarth y se exportan como puntos de entrenamiento para una receta de regresión. Leer GEDI requiere una cuenta NASA Earthdata."
+        },
+        "fr": {
+          "tagline": "Biomasse aérienne issue du lidar GEDI calibré avec des placettes d’inventaire forestier, cartographiée à partir des embeddings OlmoEarth",
+          "description": "GEDI Calibration apparie des placettes d’inventaire forestier aux tirs lidar GEDI Version 3 et ajuste un modèle de biomasse, selon Bullock et al. (2023). Le modèle valorise un échantillon d’empreintes GEDI, qui entraînent une carte de biomasse issue des embeddings OlmoEarth et s’exportent comme points d’entraînement pour une recette de régression. Lire GEDI requiert un compte NASA Earthdata."
+        }
+      }
     }
   ],
   "tags": [
